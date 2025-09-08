@@ -1,4 +1,4 @@
-URL Shortener Frontend for Roll Number 2201641550031-
+URL Shortener Frontend from Roll Number 2201641550031-
 
 -This is the frontend React application for the URL Shortener project. It allows users to shorten long URLs, view statistics for each shortened URL, and manage URL redirection, all within a user-friendly interface.
 
